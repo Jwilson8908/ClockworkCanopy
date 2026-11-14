@@ -1,0 +1,115 @@
+{
+  "date": "2026-11-14",
+  "environment": "Unreal Engine 5.8 PIE with NullRHI, after steampunk art pass",
+  "success": true,
+  "checks": [
+    {
+      "check": "Both buttons reference their corresponding doors",
+      "passed": true
+    },
+    {
+      "check": "Both doors begin locked",
+      "passed": true
+    },
+    {
+      "check": "Matching pickup and button have identical configured colors",
+      "passed": true
+    },
+    {
+      "check": "Wrong-color pickup differs from blue button",
+      "passed": true
+    },
+    {
+      "check": "PickupMesh has a dynamic color material",
+      "passed": true
+    },
+    {
+      "check": "ButtonTop has a dynamic color material",
+      "passed": true
+    },
+    {
+      "check": "DoorPanel has a dynamic color material",
+      "passed": true
+    },
+    {
+      "check": "Wrong-color cube does not count or unlock door",
+      "passed": true
+    },
+    {
+      "check": "Wrong-color cube leaves button raised",
+      "passed": true
+    },
+    {
+      "check": "E cannot open a locked door",
+      "passed": true
+    },
+    {
+      "check": "Matching cube counts once and unlocks linked door",
+      "passed": true
+    },
+    {
+      "check": "Matching cube depresses button",
+      "passed": true
+    },
+    {
+      "check": "Unlocking does not automatically open door",
+      "passed": true
+    },
+    {
+      "check": "Unrelated amber door stays locked",
+      "passed": true
+    },
+    {
+      "check": "Nearby E opens unlocked blue door",
+      "passed": true
+    },
+    {
+      "check": "Door hinge animates away from player",
+      "passed": true
+    },
+    {
+      "check": "E grabs the matching physics cube",
+      "passed": true
+    },
+    {
+      "check": "Grabbing removes matching overlap and locks door",
+      "passed": true
+    },
+    {
+      "check": "Button rises after cube is picked up",
+      "passed": true
+    },
+    {
+      "check": "Removing matching cube closes door",
+      "passed": true
+    },
+    {
+      "check": "E drops cube and restores physics",
+      "passed": true
+    },
+    {
+      "check": "Two matching cubes are tracked independently",
+      "passed": true
+    },
+    {
+      "check": "Removing one matching cube keeps door unlocked",
+      "passed": true
+    },
+    {
+      "check": "Removing last matching cube relocks door",
+      "passed": true
+    },
+    {
+      "check": "Amber station works independently",
+      "passed": true
+    },
+    {
+      "check": "Player standing on blue button does not unlock it",
+      "passed": true
+    },
+    {
+      "check": "Unlinked button handles missing TargetDoor without crashing",
+      "passed": true
+    }
+  ]
+}
