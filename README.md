@@ -1,31 +1,49 @@
-# Clockwork Canopy Module Three Tutorial
+# Clockwork Canopy: Steampunk Color Puzzle
 
 Jordan Wilson — GAM 303
 
-Open ClockworkCanopy.uproject with Unreal Engine 5.8. The startup map is /Game/Maps/ModuleThreeMovement. This is a separate tutorial project; the final platformer is still in development.
+Open `ClockworkCanopy.uproject` in Unreal Engine 5.8. The startup level is `/Game/Maps/ModuleFourPuzzle`. This separate tutorial project contains the new puzzle and retains the earlier tutorial assets.
 
-## Controls
+## Steampunk workshop
 
-WASD: move. Mouse: look. Space: jump. E or left mouse button: interact while aiming at a nearby object. Escape: stop Play mode.
+Brass-framed valve doors, riveted copper cube fittings, mechanical pressure plates, copper overhead pipes, boilers with pressure gauges, iron supports, and a wooden workshop floor. Blue and amber remain the puzzle matching cues. Decorative geometry has no collision so it does not interfere with interaction traces or movement. All styling uses native Unreal geometry and materials.
 
-## Door demonstration
+## Play
 
-Walk to the brass door. Standing nearby without input leaves it closed. Aim at the panel and press E. The door swings away from the player. Walk through, look back at the panel, and press E to close it. Press E again from the other side to demonstrate the opposite opening direction. Interaction must pass the overlap check even if the camera trace can reach the panel.
+- WASD: move; mouse: look; Space: jump.
+- Aim at a nearby cube and press E or left-click to grab it. Press again to drop it.
+- Place a cube on the button with the same color. The plate depresses and its linked door unlocks.
+- Walk to the unlocked door, aim at it, and press E. It opens away from the player.
+- Remove the matching cube. The plate rises and the door closes and locks.
+- Blue and amber stations work independently. The player and wrong-color cubes cannot activate a button.
 
-## Turret demonstration
+## Blueprint setup
 
-Continue past the door toward the turret. Its detection sphere has a 700-unit radius, marked approximately by the teal line on the center path. Move sideways within range to show the barrel tracking and firing. Leave range to show tracking and firing stop. Projectiles use collision as their root, destroy on overlap or impact, and expire after five seconds.
+`/Game/Interactables/BP_PhysicsPickup`: `PickupColor` is instance editable. Its Construction Script creates `ColorDMI` and sets the shared material's `Color` parameter. The existing grab/drop interaction disables collision while held and restores collision and physics when dropped.
 
-## Blueprints to show
+`/Game/AnimatedInteractables/BP_Button`: assign the instance-editable `PickupColor` and `TargetDoor` in Details. Begin/end actor overlaps accept only the physics-pickup class with the matching color. `MatchingCount` handles multiple matching cubes. `UpdateState` sets the plate target and safely notifies the linked door. `AnimateButton` smoothly changes the plate's relative Z position.
 
-- /Game/AnimatedInteractables/BP_Door: Interact, AnimateDoor, EventGraph.
-- /Game/Player/BP_ClockworkPlayer: input event and TryInteract door path.
-- /Game/Enemy/Turret/BP_Turret: FollowPlayer, FireAtPlayer, EventGraph.
-- /Game/Enemy/Turret/BP_TurretProjectile: collision events and ProjectileMovement component.
+`/Game/AnimatedInteractables/BP_Door`: the instance-editable `PickupColor` sets its visible color. `IsUnlocked` gates the existing overlap-and-input interaction. `SetUnlocked(false)` closes and locks the door. Opening retains the existing away-from-player direction calculation.
 
-Door animation uses a 0.02-second timer rather than a Timeline. Turret tracking uses a 0.05-second timer and firing uses a separate 0.8-second timer. Both turret functions guard against a player outside DetectionRange. No asset packs or starter content were added; geometry uses engine primitive shapes.
+`/Game/Materials/M_PuzzleColor`: shared vector parameter named `Color`. Use exactly the same `PickupColor` value for a matching cube and button. The door color is a visual cue; the button's `TargetDoor` reference determines which door it controls.
 
-## Submission
+All gameplay graphs contain explanatory comments. Button animation uses a 0.02-second timer with constant interpolation instead of the video's Timeline; the pressed/raised behavior is equivalent. The button moves from Z=22 to Z=16. Assign only one controlling button per door in this tutorial; multiple cubes on one button are supported, but multiple independent buttons controlling one door would need a shared gate controller.
 
-Submit the MP4 screencast and the separate Module Three Skills Implementation Plan DOCX. The project is provided so you can inspect, run, and record the Blueprints. A recording of gameplay alone is insufficient: show the final Blueprint graphs at readable zoom.
+## Recording order
 
+1. Show a locked door before placing a cube.
+2. Drop the wrong-color cube on a button. Show that the plate and door stay inactive.
+3. Put the matching cube on the button. Show the plate depress, then press E at the linked door and walk through.
+4. Pick up the matching cube again. Show the plate rise and the door close and lock.
+5. Repeat the matching-color interaction at the other station.
+6. Show the pickup Construction Script, button EventGraph, UpdateState, AnimateButton, and door Interact/SetUnlocked graphs. Zoom in and pan between logical sections so the node labels can be read.
+
+Short narration: “Only a physics cube with the matching color activates this button. The button animates down and unlocks its assigned door, which still requires nearby input to open. Removing the cube raises the button and closes and locks the door.”
+
+## Possible final-project use
+
+I can adapt this puzzle to an optional workshop passage in Clockwork Canopy. Matching colors would help the player identify the cube, button, and door that belong together. The overlap checks, editable references, and lock state give me reusable interaction logic, while the main platformer movement, boiler-cell collection, and enemy-stomp systems remain the priority.
+
+
+
+Repository setup: The Unreal project is stored at the repository root. Git LFS tracks all .uasset and .umap files. Saved, Intermediate, DerivedDataCache, and Binaries are ignored. Earlier Module Three submission files are preserved in Submissions/ModuleThree.
