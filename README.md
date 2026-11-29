@@ -1,3 +1,18 @@
+# Clockwork Canopy Coursework
+
+Jordan Wilson | GAM 303 | Unreal Engine 5.8 | Private course repository
+
+## Current projects
+
+- [Outdoor FPS level blockout](Projects/OutdoorBlockout): trees, rocks, cover, an enterable workshop with doors/windows, and two connected routes. All 28 recorded gameplay checks passed. The Word implementation plan and recording guide are in its Submissions/OutdoorBlockout folder.
+- [Milestone Two platformer alpha](Projects/Alpha): the 2.5D robot platformer with double jumping, health/immunity, enemy stomping, six unique boiler cells, and the arena gate. All 78 recorded alpha checks passed. The completed matrix/test plan is in its Submissions folder; reproducible evidence is in TestEvidence.
+
+Clone this repository using GitHub Desktop with Git LFS available, then open ClockworkCanopy.uproject inside the project folder you want. Each project keeps its own Config and Content folders. The outdoor project starts on ModuleFiveOutdoorBlockout; the alpha starts on L_ClockworkCanopy.
+
+The alpha's boss fight and complete menus retain their later-phase schedule. The earlier button-and-door tutorial remains in the repository root; its project file opens that earlier tutorial.
+
+## Earlier tutorial documentation
+
 # Clockwork Canopy: Steampunk Color Puzzle
 
 Jordan Wilson — GAM 303

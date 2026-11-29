@@ -1,0 +1,7 @@
+Use the full Unreal Editor executable, not UnrealEditor-Cmd, because the tests need Play in Editor ticks.
+
+Launch the supplied project with -unattended -NullRHI -nosplash and -ExecCmds="py ABSOLUTE_PATH_TO_PROJECT/TestEvidence/TestAlpha.py".
+
+The script writes a new tests.json here. AlphaTestResults.json preserves the verified November 29 run. Tests manipulate isolated runtime fixtures and do not save played progress.
+
+The suite tests both movement directions and plane constraint, the side-camera follow offset, ground/double jump behavior, one-second damage immunity, body/rising/head enemy contact, every cell overlap and unique ID, gate thresholds/socket lights, collection award order, and the both lower-route and upper-route start-to-arena traversals. Keyboard input mappings and their native Blueprint connections are inspected in addition to the runtime movement/jump requests.
