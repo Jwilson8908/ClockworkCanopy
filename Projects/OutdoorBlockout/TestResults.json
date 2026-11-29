@@ -1,0 +1,119 @@
+{
+  "date": "2026-11-23",
+  "environment": "Unreal Engine 5.8 Play in Editor with NullRHI",
+  "success": true,
+  "checks": [
+    {
+      "check": "First-person player spawns at safe arrival",
+      "passed": true
+    },
+    {
+      "check": "Outdoor level uses its own HUD and game mode",
+      "passed": true
+    },
+    {
+      "check": "Both workshop doors are unlocked for exploration",
+      "passed": true
+    },
+    {
+      "check": "Placeholder trees rocks and foliage exist",
+      "passed": true
+    },
+    {
+      "check": "Main approach capsule clearance segment 1",
+      "passed": true
+    },
+    {
+      "check": "Main approach capsule clearance segment 2",
+      "passed": true
+    },
+    {
+      "check": "Main approach capsule clearance segment 3",
+      "passed": true
+    },
+    {
+      "check": "Main approach capsule clearance segment 4",
+      "passed": true
+    },
+    {
+      "check": "Main approach capsule clearance segment 5",
+      "passed": true
+    },
+    {
+      "check": "Main approach capsule clearance segment 6",
+      "passed": true
+    },
+    {
+      "check": "Closed door physically blocks entrance",
+      "passed": true
+    },
+    {
+      "check": "Front window has an actual collision opening",
+      "passed": true
+    },
+    {
+      "check": "Window sill remains solid",
+      "passed": true
+    },
+    {
+      "check": "Solid wall blocks movement outside doorway",
+      "passed": true
+    },
+    {
+      "check": "Interior clear route between doors",
+      "passed": true
+    },
+    {
+      "check": "Back window opening is clear",
+      "passed": true
+    },
+    {
+      "check": "Ramp surface exists at X -1750",
+      "passed": true
+    },
+    {
+      "check": "Ramp surface exists at X -850",
+      "passed": true
+    },
+    {
+      "check": "Ramp surface exists at X 850",
+      "passed": true
+    },
+    {
+      "check": "Ramp surface exists at X 1750",
+      "passed": true
+    },
+    {
+      "check": "Overlook deck route has headroom",
+      "passed": true
+    },
+    {
+      "check": "Lower bypass reaches rear courtyard",
+      "passed": true
+    },
+    {
+      "check": "Nearby E opens workshop entrance",
+      "passed": true
+    },
+    {
+      "check": "Open entrance accommodates player capsule",
+      "passed": true
+    },
+    {
+      "check": "Nearby E opens rear exit",
+      "passed": true
+    },
+    {
+      "check": "Open rear exit accommodates player capsule",
+      "passed": true
+    },
+    {
+      "check": "Destination courtyard is accessible",
+      "passed": true
+    },
+    {
+      "check": "Character walks up ramp across overlook and down other side",
+      "passed": true
+    }
+  ]
+}

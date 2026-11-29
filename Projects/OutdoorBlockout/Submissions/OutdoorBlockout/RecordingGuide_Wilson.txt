@@ -1,0 +1,14 @@
+GAM 303 Outdoor Level Recording Guide
+Jordan Wilson
+
+1. Open ClockworkCanopy.uproject. Confirm the map is ModuleFiveOutdoorBlockout.
+2. Before Play, show the whole yard from the editor camera. Point out the safe start, workshop, boiler tower, cover, trees, rocks, and the ramp loop.
+3. Play from the safe arrival. Walk the brass main route around the cover. Explain that the chimney is the destination landmark and the ground strips guide movement.
+4. Press E at the workshop door. Enter, look through the real window openings, show the interior, and leave through the rear door into the teal courtyard.
+5. Walk around the outside and demonstrate the ramp route, overlook, and descent. Show that this route reconnects with the destination and can be traveled in both directions.
+6. Exit Play. In OutdoorBlockout/Meshes, show SM_Wall600, SM_Doorway600, and SM_Window600. Explain that boxes and Boolean modeling created reusable pieces with real openings, consistent dimensions, and base pivots.
+7. Show BP_ClockworkPlayer movement and interaction trace, and BP_Door Interact and AnimateDoor. Zoom until the nodes can be read. Briefly show BP_BlockoutGameMode and the simple BP_BlockoutHUD.
+8. Briefly describe the implementation plan in your Word document. Explain how blockout, landmarks, and alternate routes transfer to Clockwork Canopy's platforming level.
+9. Save the screencast as an MP4, for example GAM303_OutdoorLevel_Screencast_Wilson.mp4.
+
+Suggested narration: I blocked out this outdoor yard with simple geometry so I could test player scale and movement before adding art. The brass trail and boiler tower guide the main route, while the ramp offers another way around the workshop. The building has working doors and real window openings. I will use the same process to test Clockwork Canopy's upper and lower platforming routes before adding detailed steampunk assets.
