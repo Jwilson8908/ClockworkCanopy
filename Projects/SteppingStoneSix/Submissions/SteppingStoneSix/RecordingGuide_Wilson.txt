@@ -23,3 +23,6 @@ Short narration prompts
 "Restart reloads the level, restoring the cells, health, timer and gameplay input."
 
 Review the saved MP4 before submission. Confirm the level, readable code with inline comments, your narration, both outcomes, button behavior, repository source and commits pages are visible.
+
+Publish before recording the repository section
+The new project is committed locally on branch coursework/stepping-stone-six. In GitHub Desktop select ClockworkCanopy, choose that branch, and click Publish branch. On GitHub select the same branch, open Projects/SteppingStoneSix for the source page, and open the commits page for that branch. The new local commit is 66d1108. The upload was not completed because remote access to GitHub Desktop timed out.
