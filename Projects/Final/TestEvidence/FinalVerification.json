@@ -1,0 +1,51 @@
+{
+  "date": "2026-12-05",
+  "build": "Clockwork Canopy Final Project Part I",
+  "author": "Jordan Wilson",
+  "engine": "Unreal Engine 5.8",
+  "success": true,
+  "runtime_and_route_checks": 174,
+  "structural_checks": 94,
+  "reports": {
+    "CoreRegression": {
+      "checks": 78,
+      "success": true
+    },
+    "FinalGameLoop": {
+      "checks": 42,
+      "success": true
+    },
+    "BothRouteOrders": {
+      "checks": 44,
+      "success": true
+    },
+    "BlueprintAudit": {
+      "checks": 94,
+      "success": true
+    },
+    "RenderedMenu": {
+      "checks": 10,
+      "success": true
+    }
+  },
+  "visual_review": [
+    "Three gear icons at full health and two after damage.",
+    "Collected/remaining counts and elapsed time are readable.",
+    "Mission changes after all six cells. Arena pressure gauge and recovery warning visible.",
+    "Victory result shows final time, six cells and Restart/Quit buttons."
+  ],
+  "limitations": [
+    "Core movement/contact regression fixes bot positions and disables boss combat in unsaved runtime fixtures. Moving enemies and boss combat are independently verified by FinalGameLoop.json.",
+    "BothRouteOrders.json isolates topology by removing enemies and keeping the boss dormant in the test world. It physically traverses and collects both route orders without saving test fixtures into the level.",
+    "Menu tests use rendering enabled because NullRHI does not tick UMG fades. Button actions are invoked through actual UMG OnClicked delegates. Keyboard bindings are inspected; automated tests inject native movement/jump requests or call the same pause function bound to input.",
+    "Tests run in Unreal Editor 5.8 on macOS. Packaged Windows executables, gamepad controls and cross-platform performance are not verified.",
+    "Optional historical turret-projectile owner-ignore and five-second-expiry checks remain unexecuted. Turrets/projectiles are not required or used by the final platformer."
+  ],
+  "repository": "https://github.com/Jwilson8908/ClockworkCanopy",
+  "feature_branch": "feature/final-guardian-loop",
+  "pull_request": "https://github.com/Jwilson8908/ClockworkCanopy/pull/5",
+  "tasks": [
+    3,
+    4
+  ]
+}
