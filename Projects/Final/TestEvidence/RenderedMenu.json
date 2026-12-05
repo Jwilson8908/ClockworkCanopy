@@ -1,0 +1,60 @@
+{
+  "checks": [
+    {
+      "check": "Main menu displays all four required buttons",
+      "passed": true
+    },
+    {
+      "check": "Main menu uses visible cursor and UI input",
+      "passed": true
+    },
+    {
+      "check": "Menu entrance animation fades from transparent to opaque",
+      "passed": true
+    },
+    {
+      "check": "Controls includes movement jump interaction and game rules",
+      "passed": true
+    },
+    {
+      "check": "Controls uses the separate information animation",
+      "passed": true
+    },
+    {
+      "check": "Credits lists Jordan Wilson GAM 303 and Joseph Whitworth",
+      "passed": true
+    },
+    {
+      "check": "Information fade replays and completes after Credits click",
+      "passed": true
+    },
+    {
+      "check": "Play opens the actual playable boiler-cell level",
+      "passed": true
+    },
+    {
+      "check": "Play restores mouse-look input and hides menu cursor",
+      "passed": true
+    },
+    {
+      "check": "Quit button ends the game session",
+      "passed": true
+    }
+  ],
+  "step": 5,
+  "last": 232863.201844333,
+  "start": 232855.647796166,
+  "done": true,
+  "first_opacity": 0.0,
+  "min_opacity": 0.09502214193344116,
+  "info_start": 1.0,
+  "min_info_1": 0.0,
+  "info_end": 0.9949363470077515,
+  "info_anim": "<Object '/Game/ModuleSixMenu/WBP_MainMenu.WBP_MainMenu_C:InfoFadeIn_INST' (0x7db06a1a2c0) Class 'WidgetAnimation'>",
+  "main_anim": "<Object '/Game/ModuleSixMenu/WBP_MainMenu.WBP_MainMenu_C:MenuFadeIn_INST' (0x7db0bb8d740) Class 'WidgetAnimation'>",
+  "info_time": 0.0,
+  "info_playing": false,
+  "min_info_2": 0.0,
+  "success": true,
+  "close_start": 232863.202267083
+}
