@@ -1,0 +1,70 @@
+{
+  "checks": [
+    {
+      "check": "Round starts with 3 health and no objectives",
+      "passed": true
+    },
+    {
+      "check": "Countdown starts at 120 seconds",
+      "passed": true
+    },
+    {
+      "check": "Three objective pickups exist",
+      "passed": true
+    },
+    {
+      "check": "Outdoor placeholders include trees rocks bushes",
+      "passed": true
+    },
+    {
+      "check": "Timer counts down during play",
+      "passed": true
+    },
+    {
+      "check": "First actual pickup increments total",
+      "passed": true
+    },
+    {
+      "check": "Collected actor destroys itself",
+      "passed": true
+    },
+    {
+      "check": "Overlook objective increments once",
+      "passed": true
+    },
+    {
+      "check": "All three objectives within time produce win",
+      "passed": true
+    },
+    {
+      "check": "Win widget is displayed with Restart and Quit",
+      "passed": true
+    },
+    {
+      "check": "Mouse released for result buttons",
+      "passed": true
+    },
+    {
+      "check": "Finished round rejects damage and extra awards",
+      "passed": true
+    },
+    {
+      "check": "Expired timer with incomplete objectives loses",
+      "passed": true
+    },
+    {
+      "check": "Lose widget displays Restart and Quit",
+      "passed": true
+    },
+    {
+      "check": "Zero health independently produces lose",
+      "passed": true
+    }
+  ],
+  "step": 6,
+  "done": true,
+  "timer0": 119.05022466182709,
+  "actor_count": 180,
+  "endtime": 115.602568667382,
+  "success": true
+}
