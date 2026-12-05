@@ -1,0 +1,31 @@
+{
+  "checks": [
+    {
+      "check": "Win result ready for button test",
+      "passed": true
+    },
+    {
+      "check": "Win Restart reloads health objective and timer state",
+      "passed": true
+    },
+    {
+      "check": "Win Restart respawns every objective",
+      "passed": true
+    },
+    {
+      "check": "Lose result ready for button test",
+      "passed": true
+    },
+    {
+      "check": "Lose Restart restores gameplay input and fresh round",
+      "passed": true
+    },
+    {
+      "check": "Quit button ends Play In Editor",
+      "passed": true
+    }
+  ],
+  "step": 5,
+  "done": true,
+  "success": true
+}

@@ -1,0 +1,18 @@
+GAM 303 Module Six Tutorial
+Jordan Wilson
+Suggested filename: GAM303_ModuleSixTutorial_Wilson.mp4
+
+Record this corrected MAIN MENU assignment. The previous stepping-stone gameplay demonstration is a separate task.
+
+1. Open the ModuleSixMainMenu map and press Play. Show the entire menu fading in.
+2. Click Controls. Show its fade animation and pause so movement controls AND game rules are readable.
+3. Click Credits. Show Jordan Wilson, GAM 303, and instructor Joseph Whitworth.
+4. Click Play. Show that the actual game starts and mouse look works. Press Esc to stop Play In Editor.
+5. Show WBP_MainMenu in Designer. Open Animations and preview MenuFadeIn, then InfoFadeIn. Both are editable UMG timelines.
+6. Show WBP_MainMenu EventGraph, ShowControls and ShowCredits with readable node labels and inline comments. Show BP_MainMenuGameMode BeginPlay, which creates the menu, focuses UI input and shows the cursor.
+7. Start the menu again and click Quit LAST. In the editor Quit stops Play In Editor; in a standalone game it exits the application.
+8. Briefly explain your implementation plan in at least three sentences. The accompanying SkillsImplementationPlan_Wilson.txt contains a ready-to-read explanation.
+
+This corrected rubric does not request repository source or commits pages, completion of all boiler-cell objectives, or a win-and-lose demonstration.
+
+The menu animations last 0.7 seconds and 0.4 seconds. Keep the camera still, use 1080p at 30 fps, and leave each page visible long enough to read. If narrating, unmute Mic/Aux in OBS and make a short microphone test first.

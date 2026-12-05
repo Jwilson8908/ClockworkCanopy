@@ -1,0 +1,28 @@
+Stepping Stone Six screencast
+Jordan Wilson
+Required filename: SteppingStoneSix_Wilson.mp4
+
+Unmute Mic/Aux in OBS before recording; this assignment REQUIRES narration. Use 1920x1080 output at 30 fps.
+
+Use the SteppingStoneSix map in this project. Record the entire walkthrough with your own narration. Keep Blueprint text readable; pan slowly between comment groups.
+
+1. Show the entire level from above. Explain that basic geometry forms the trees, rocks, bushes, workshop, cover and ramps. Show the daylight and readable interior.
+2. Show BP_TimedBoilerGameMode. Explain BeginPlay, the 120-second deadline, MonitorRound, RegisterCell, ReceiveSteamDamage, ShowWin and ShowLose. State that RoundState prevents duplicate results, the deadline uses the game clock, and damage has a one-second cooldown.
+3. Show BP_BoilerCell and BP_SteamHazard. Explain proximity collection, destroying the collected actor, and steam damage.
+4. Show BP_BoilerHUD. Explain the objective count, health, timer and controls.
+5. Show WBP_Win and WBP_Lose in Designer, then Graph. Explain Restart reloads the level to reset all state, and Quit ends the game session. In the editor, Quit stops Play In Editor.
+6. Show the repository source page containing this assignment's project, then its commits page. Ensure the new assignment is actually uploaded before recording this section.
+7. Play and collect all THREE cells before the timer expires: the brass main-path bend, the upper overlook, and the workshop interior. E opens the workshop doors. Show the win screen and click Restart.
+8. Show a loss by standing near a teal steam vent until health reaches zero. Show Lose and click Restart.
+9. For the timeout condition, let the timer expire without completing the three objectives. Show the lose screen. Click Quit last.
+
+Short narration prompts
+"I blocked out the outdoor level using simple geometry so I could test scale, routes and player guidance before adding detailed art."
+"The game mode tracks three boiler cells, three health points and a 120-second deadline. It shows the win widget only when every cell is collected before the deadline."
+"The lose widget appears when time expires with objectives unfinished or health reaches zero. Both screens have Restart and Quit buttons."
+"Restart reloads the level, restoring the cells, health, timer and gameplay input."
+
+Review the saved MP4 before submission. Confirm the level, readable code with inline comments, your narration, both outcomes, button behavior, repository source and commits pages are visible.
+
+Publish before recording the repository section
+The new project is committed locally on branch coursework/stepping-stone-six. In GitHub Desktop select ClockworkCanopy, choose that branch, and click Publish branch. On GitHub select the same branch, open Projects/SteppingStoneSix for the source page, and open the commits page for that branch. The new local commit is 66d1108. The upload was not completed because remote access to GitHub Desktop timed out.

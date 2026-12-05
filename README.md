@@ -62,3 +62,13 @@ I can adapt this puzzle to an optional workshop passage in Clockwork Canopy. Mat
 
 
 Repository setup: The Unreal project is stored at the repository root. Git LFS tracks all .uasset and .umap files. Saved, Intermediate, DerivedDataCache, and Binaries are ignored. Earlier Module Three submission files are preserved in Submissions/ModuleThree.
+
+
+## Stepping Stone Six
+
+[Outdoor blockout with timed boiler-cell objectives and win and lose widgets](Projects/SteppingStoneSix). Includes Restart and Quit, commented gameplay Blueprints, runtime test evidence, and a narrated recording guide. Open its `ClockworkCanopy.uproject` and use the `SteppingStoneSix` map.
+
+
+## Module Six animated main menu
+
+[Open the corrected Module Six project](Projects/ModuleSixMenu). Includes Play, Controls and Rules, Credits for Jordan Wilson and Joseph Whitworth, Quit, two editable UMG animations, 10 passing menu checks, and the formatted Word implementation plan. The startup map is ModuleSixMainMenu.
