@@ -1,0 +1,530 @@
+{
+  "date": "2026-11-29",
+  "build": "Clockwork Canopy Milestone Two Alpha",
+  "engine": "Unreal Engine 5.8",
+  "method": "Play in Editor with NullRHI. Direct runtime movement/jump requests, overlap fixtures, capsule sweeps, and physical lower-route and upper-route/arena traversals. Keyboard mappings inspected separately. Rendered game frames exposed and verified the camera-direction correction.",
+  "alpha_requirements": [
+    "R01",
+    "R02",
+    "R03",
+    "R04",
+    "R05",
+    "R06",
+    "R08",
+    "R09",
+    "R10",
+    "R16"
+  ],
+  "success": true,
+  "passed_checks": 78,
+  "checks": [
+    {
+      "req": "R01",
+      "check": "Plane constraint enabled with Y normal",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "req": "R04",
+      "check": "Two-jump limit configured",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "req": "R05",
+      "check": "Starts with three HP",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "req": "R09",
+      "check": "Starts at zero of six unique cells",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "req": "R08",
+      "check": "Exactly six cells with unique one-hot IDs",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "req": "R10",
+      "check": "Gate physically blocks at zero cells",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "req": "R16",
+      "check": "Complete map includes fifteen platforms and two raised arena platforms",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "req": "R02",
+      "check": "Side camera faces the plane and exposes upcoming landings",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "req": "R16",
+      "check": "Lower route has walking headroom under Upper A",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "req": "R01",
+      "check": "Movement input travels right",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "req": "R01",
+      "check": "Movement input travels left",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "req": "R01",
+      "check": "Depth-directed input cannot leave plane",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "req": "R03",
+      "check": "One held jump rises and lands without repeating",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "req": "R04",
+      "check": "Second airborne jump increases height and third is rejected",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "req": "R04",
+      "check": "Landing restores jump count",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "req": "R05",
+      "check": "First damage removes exactly one HP",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "req": "R05",
+      "check": "Damage inside immunity interval is ignored",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "req": "R05",
+      "check": "Damage after one second is accepted",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "req": "R06",
+      "check": "Side contact damages player without killing enemy",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "req": "R06",
+      "check": "Rising through head area does not count as stomp",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "req": "R06",
+      "check": "Descending head hit destroys bot and bounces without damage",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "req": "R08",
+      "check": "Overlap consumes unique cell 4 without interaction input",
+      "passed": true,
+      "detail": "actor_valid=False count=1 before=0 mask=8 consumed=destroyed"
+    },
+    {
+      "req": "R09",
+      "check": "Collected and remaining totals reconcile after cell 4",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "req": "R08",
+      "check": "Overlap consumes unique cell 5 without interaction input",
+      "passed": true,
+      "detail": "actor_valid=False count=2 before=1 mask=24 consumed=destroyed"
+    },
+    {
+      "req": "R09",
+      "check": "Collected and remaining totals reconcile after cell 5",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "req": "R08",
+      "check": "Overlap consumes unique cell 6 without interaction input",
+      "passed": true,
+      "detail": "actor_valid=False count=3 before=2 mask=56 consumed=destroyed"
+    },
+    {
+      "req": "R09",
+      "check": "Collected and remaining totals reconcile after cell 6",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "req": "R08",
+      "check": "Overlap consumes unique cell 1 without interaction input",
+      "passed": true,
+      "detail": "actor_valid=False count=4 before=3 mask=57 consumed=destroyed"
+    },
+    {
+      "req": "R09",
+      "check": "Collected and remaining totals reconcile after cell 1",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "req": "R08",
+      "check": "Overlap consumes unique cell 2 without interaction input",
+      "passed": true,
+      "detail": "actor_valid=False count=5 before=4 mask=59 consumed=destroyed"
+    },
+    {
+      "req": "R09",
+      "check": "Collected and remaining totals reconcile after cell 2",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "req": "R10",
+      "check": "Gate remains closed at five",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "req": "R08",
+      "check": "Overlap consumes unique cell 3 without interaction input",
+      "passed": true,
+      "detail": "actor_valid=False count=6 before=5 mask=63 consumed=destroyed"
+    },
+    {
+      "req": "R09",
+      "check": "Collected and remaining totals reconcile after cell 3",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "req": "R10",
+      "check": "All six progress sockets light",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "req": "R10",
+      "check": "Gate opens and clears player capsule at six",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "req": "R09",
+      "check": "Duplicate and invalid cell IDs cannot inflate total",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "req": "R10",
+      "check": "Fresh zero-cell test fixture relocks gate",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "req": "R10",
+      "check": "Lower-first award order remains closed at five",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "req": "R10",
+      "check": "Lower-first six-cell award order also opens gate",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "req": "R02",
+      "check": "Camera follows lower_route waypoint 1",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "req": "R16",
+      "check": "Traverse lower_route waypoint 1",
+      "passed": true,
+      "detail": "X 3000, floor -160"
+    },
+    {
+      "req": "R02",
+      "check": "Camera follows lower_route waypoint 2",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "req": "R16",
+      "check": "Traverse lower_route waypoint 2",
+      "passed": true,
+      "detail": "X 3900, floor 0"
+    },
+    {
+      "req": "R02",
+      "check": "Camera follows lower_route waypoint 3",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "req": "R16",
+      "check": "Traverse lower_route waypoint 3",
+      "passed": true,
+      "detail": "X 5000, floor 0"
+    },
+    {
+      "req": "R02",
+      "check": "Camera follows lower_route waypoint 4",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "req": "R16",
+      "check": "Traverse lower_route waypoint 4",
+      "passed": true,
+      "detail": "X 6100, floor -160"
+    },
+    {
+      "req": "R02",
+      "check": "Camera follows lower_route waypoint 5",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "req": "R16",
+      "check": "Traverse lower_route waypoint 5",
+      "passed": true,
+      "detail": "X 6900, floor 0"
+    },
+    {
+      "req": "R16",
+      "check": "Complete lower route traversal with headroom",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "req": "R02",
+      "check": "Camera follows route waypoint 1",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "req": "R16",
+      "check": "Traverse route waypoint 1",
+      "passed": true,
+      "detail": "X 1200, floor 0"
+    },
+    {
+      "req": "R02",
+      "check": "Camera follows route waypoint 2",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "req": "R16",
+      "check": "Traverse route waypoint 2",
+      "passed": true,
+      "detail": "X 1950, floor 220"
+    },
+    {
+      "req": "R02",
+      "check": "Camera follows route waypoint 3",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "req": "R16",
+      "check": "Traverse route waypoint 3",
+      "passed": true,
+      "detail": "X 2450, floor 0"
+    },
+    {
+      "req": "R02",
+      "check": "Camera follows route waypoint 4",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "req": "R16",
+      "check": "Traverse route waypoint 4",
+      "passed": true,
+      "detail": "X 3000, floor 220"
+    },
+    {
+      "req": "R02",
+      "check": "Camera follows route waypoint 5",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "req": "R16",
+      "check": "Traverse route waypoint 5",
+      "passed": true,
+      "detail": "X 3900, floor 400"
+    },
+    {
+      "req": "R02",
+      "check": "Camera follows route waypoint 6",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "req": "R16",
+      "check": "Traverse route waypoint 6",
+      "passed": true,
+      "detail": "X 5000, floor 400"
+    },
+    {
+      "req": "R02",
+      "check": "Camera follows route waypoint 7",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "req": "R16",
+      "check": "Traverse route waypoint 7",
+      "passed": true,
+      "detail": "X 6100, floor 220"
+    },
+    {
+      "req": "R02",
+      "check": "Camera follows route waypoint 8",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "req": "R16",
+      "check": "Traverse route waypoint 8",
+      "passed": true,
+      "detail": "X 6900, floor 0"
+    },
+    {
+      "req": "R02",
+      "check": "Camera follows route waypoint 9",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "req": "R16",
+      "check": "Traverse route waypoint 9",
+      "passed": true,
+      "detail": "X 7750, floor 0"
+    },
+    {
+      "req": "R02",
+      "check": "Camera follows route waypoint 10",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "req": "R16",
+      "check": "Traverse route waypoint 10",
+      "passed": true,
+      "detail": "X 8300, floor 200"
+    },
+    {
+      "req": "R02",
+      "check": "Camera follows route waypoint 11",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "req": "R16",
+      "check": "Traverse route waypoint 11",
+      "passed": true,
+      "detail": "X 9000, floor 0"
+    },
+    {
+      "req": "R02",
+      "check": "Camera follows route waypoint 12",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "req": "R16",
+      "check": "Traverse route waypoint 12",
+      "passed": true,
+      "detail": "X 9900, floor 200"
+    },
+    {
+      "req": "R02",
+      "check": "Camera follows route waypoint 13",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "req": "R16",
+      "check": "Traverse route waypoint 13",
+      "passed": true,
+      "detail": "X 10450, floor 0"
+    },
+    {
+      "req": "R16",
+      "check": "Complete start-to-arena traversal",
+      "passed": true,
+      "detail": ""
+    }
+  ],
+  "resolved_issues": {
+    "R05": {
+      "bug": "No remaining gameplay defect. The first isolated test could not reset a non-editable Health property.",
+      "error": "Harness exception: Health cannot be edited on instances (resolved). No gameplay Blueprint runtime error in final log.",
+      "resolution": "Made the state editor-testable, reset isolated fixtures before contact tests, and reran first-hit, immunity, sustained side-contact, and post-immunity checks. Runtime progress is not saved.",
+      "matrix": "3 HP and a one-second contact-damage guard verified; see test-plan notes for the corrected fixture setup."
+    },
+    "R08": {
+      "bug": "Initial false failure: baseline count was captured after teleport had already triggered collection. The cell itself was consumed and counted.",
+      "error": "Harness assertion expected a second increment from one overlap (resolved). No gameplay Blueprint runtime error observed.",
+      "resolution": "Capture the count before moving the player into the overlap. Retested all six actors, destruction, count increments, and duplicate IDs.",
+      "matrix": "All six placed cells automatically collect once on player overlap. Corrected the test baseline ordering before the successful retest."
+    },
+    "R02": {
+      "bug": "Rendered review found a mirrored view: positive-X movement appeared leftward on screen.",
+      "error": "Visual/control defect; no Blueprint runtime exception.",
+      "resolution": "Moved SideCamera to positive Y with yaw -90 so D/right moves right on screen. Flipped noncolliding scenery and front-facing details. Repeated all alpha runtime checks and inspected new rendered views.",
+      "matrix": "Camera direction corrected after rendered review; world +X now matches screen-right. Rechecked follow offset at all route waypoints."
+    },
+    "R16": {
+      "bug": "Capsule and walking tests found insufficient lower-route headroom and an upper overhang crowding the step back onto the gate approach. The final arena jump also needed more landing runoff.",
+      "error": "No Blueprint exception; collision sweep failed and identified an obstructed lower path.",
+      "resolution": "Lowered two lower landings/cells for 340 cm headroom, trimmed the upper exit overhang, and extended the arena floor to X11000. Moved the final test target to a safe landing at X10450. Added complete lower- and upper-route regressions.",
+      "matrix": "Complete blockout verified after lowering two lower-route landings for 340 cm headroom. Both route traversals and arena access are checked."
+    },
+    "R06": {
+      "bug": "No gameplay defect observed in the final contact checks. An early harness assertion used an unavailable validity helper.",
+      "error": "Harness AttributeError: unreal.is_valid is unavailable (resolved). No gameplay Blueprint exception observed.",
+      "resolution": "Changed the harness to SystemLibrary.is_valid and reran side, rising-head, and descending-head contact tests. Only a descending head hit destroys the bot and bounces the player.",
+      "matrix": "Dedicated head/body overlap areas and descending/height checks verified; stationary Alpha bot is separate from the scheduled Beta patrol behavior."
+    }
+  },
+  "log_notes": [
+    "No gameplay Blueprint runtime error, Accessed None, or runaway/infinite loop message was observed in the final test log.",
+    "Engine startup/audio diagnostics and the shutdown message The Editor is currently in a play mode are separate from gameplay assertions. The shutdown message follows successful assertions while PIE is stopping."
+  ],
+  "limits": [
+    "Patrol/pursuit, boss combat, full menus/results, completed gear-icon UI, and other later-phase matrix requirements remain pending.",
+    "Both collection award orders were checked, and both routes were physically traversed. Comprehensive fresh-run route-order/backtracking and missed-cell playthroughs remain the R17 Beta test."
+  ]
+}

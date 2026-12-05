@@ -1,0 +1,583 @@
+{
+  "success": true,
+  "checks": [
+    {
+      "req": "R28",
+      "check": "Compile BP_BoilerCell",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "req": "R28",
+      "check": "BP_BoilerCell UserConstructionScript avoids gameplay Tick",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "req": "R28",
+      "check": "BP_BoilerCell EventGraph has inline explanation",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "req": "R28",
+      "check": "BP_BoilerCell EventGraph avoids gameplay Tick",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "req": "R28",
+      "check": "Compile BP_BossGate",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "req": "R28",
+      "check": "BP_BossGate UserConstructionScript avoids gameplay Tick",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "req": "R28",
+      "check": "BP_BossGate UpdateGate has inline explanation",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "req": "R28",
+      "check": "BP_BossGate UpdateGate avoids gameplay Tick",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "req": "R28",
+      "check": "BP_BossGate EventGraph has inline explanation",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "req": "R28",
+      "check": "BP_BossGate EventGraph avoids gameplay Tick",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "req": "R28",
+      "check": "Compile BP_ClockworkGameMode",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "req": "R28",
+      "check": "BP_ClockworkGameMode UserConstructionScript avoids gameplay Tick",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "req": "R28",
+      "check": "BP_ClockworkGameMode EventGraph has inline explanation",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "req": "R28",
+      "check": "BP_ClockworkGameMode EventGraph avoids gameplay Tick",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "req": "R28",
+      "check": "Compile BP_ClockworkPlayer",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "req": "R28",
+      "check": "BP_ClockworkPlayer UserConstructionScript avoids gameplay Tick",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "req": "R28",
+      "check": "BP_ClockworkPlayer RegisterCell has inline explanation",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "req": "R28",
+      "check": "BP_ClockworkPlayer RegisterCell avoids gameplay Tick",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "req": "R28",
+      "check": "BP_ClockworkPlayer ReceiveContactDamage has inline explanation",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "req": "R28",
+      "check": "BP_ClockworkPlayer ReceiveContactDamage avoids gameplay Tick",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "req": "R28",
+      "check": "BP_ClockworkPlayer MonitorState has inline explanation",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "req": "R28",
+      "check": "BP_ClockworkPlayer MonitorState avoids gameplay Tick",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "req": "R28",
+      "check": "BP_ClockworkPlayer FinishWin has inline explanation",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "req": "R28",
+      "check": "BP_ClockworkPlayer FinishWin avoids gameplay Tick",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "req": "R28",
+      "check": "BP_ClockworkPlayer FinishLose has inline explanation",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "req": "R28",
+      "check": "BP_ClockworkPlayer FinishLose avoids gameplay Tick",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "req": "R28",
+      "check": "BP_ClockworkPlayer ShowPause has inline explanation",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "req": "R28",
+      "check": "BP_ClockworkPlayer ShowPause avoids gameplay Tick",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "req": "R28",
+      "check": "BP_ClockworkPlayer ResumeGame has inline explanation",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "req": "R28",
+      "check": "BP_ClockworkPlayer ResumeGame avoids gameplay Tick",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "req": "R28",
+      "check": "BP_ClockworkPlayer TogglePause has inline explanation",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "req": "R28",
+      "check": "BP_ClockworkPlayer TogglePause avoids gameplay Tick",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "req": "R28",
+      "check": "BP_ClockworkPlayer EventGraph has inline explanation",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "req": "R28",
+      "check": "BP_ClockworkPlayer EventGraph avoids gameplay Tick",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "req": "R28",
+      "check": "Compile BP_MaintenanceBot",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "req": "R28",
+      "check": "BP_MaintenanceBot UserConstructionScript avoids gameplay Tick",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "req": "R28",
+      "check": "BP_MaintenanceBot EvaluateContact has inline explanation",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "req": "R28",
+      "check": "BP_MaintenanceBot EvaluateContact avoids gameplay Tick",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "req": "R28",
+      "check": "BP_MaintenanceBot MoveBot has inline explanation",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "req": "R28",
+      "check": "BP_MaintenanceBot MoveBot avoids gameplay Tick",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "req": "R28",
+      "check": "BP_MaintenanceBot EventGraph has inline explanation",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "req": "R28",
+      "check": "BP_MaintenanceBot EventGraph avoids gameplay Tick",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "req": "R28",
+      "check": "Compile WBP_GameHUD",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "req": "R28",
+      "check": "WBP_GameHUD UserConstructionScript avoids gameplay Tick",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "req": "R28",
+      "check": "WBP_GameHUD EventGraph has inline explanation",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "req": "R28",
+      "check": "WBP_GameHUD EventGraph avoids gameplay Tick",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "req": "R28",
+      "check": "Compile BP_BoilerGuardian",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "req": "R28",
+      "check": "BP_BoilerGuardian UserConstructionScript avoids gameplay Tick",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "req": "R28",
+      "check": "BP_BoilerGuardian UpdateBoss has inline explanation",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "req": "R28",
+      "check": "BP_BoilerGuardian UpdateBoss avoids gameplay Tick",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "req": "R28",
+      "check": "BP_BoilerGuardian StartWarning has inline explanation",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "req": "R28",
+      "check": "BP_BoilerGuardian StartWarning avoids gameplay Tick",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "req": "R28",
+      "check": "BP_BoilerGuardian StartCharge has inline explanation",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "req": "R28",
+      "check": "BP_BoilerGuardian StartCharge avoids gameplay Tick",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "req": "R28",
+      "check": "BP_BoilerGuardian StartRecovery has inline explanation",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "req": "R28",
+      "check": "BP_BoilerGuardian StartRecovery avoids gameplay Tick",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "req": "R28",
+      "check": "BP_BoilerGuardian EvaluateBossContact has inline explanation",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "req": "R28",
+      "check": "BP_BoilerGuardian EvaluateBossContact avoids gameplay Tick",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "req": "R28",
+      "check": "BP_BoilerGuardian TakeValveHit has inline explanation",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "req": "R28",
+      "check": "BP_BoilerGuardian TakeValveHit avoids gameplay Tick",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "req": "R28",
+      "check": "BP_BoilerGuardian UpdateWarningLamp has inline explanation",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "req": "R28",
+      "check": "BP_BoilerGuardian UpdateWarningLamp avoids gameplay Tick",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "req": "R28",
+      "check": "BP_BoilerGuardian UpdateValve has inline explanation",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "req": "R28",
+      "check": "BP_BoilerGuardian UpdateValve avoids gameplay Tick",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "req": "R28",
+      "check": "BP_BoilerGuardian UpdatePower has inline explanation",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "req": "R28",
+      "check": "BP_BoilerGuardian UpdatePower avoids gameplay Tick",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "req": "R28",
+      "check": "BP_BoilerGuardian EventGraph has inline explanation",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "req": "R28",
+      "check": "BP_BoilerGuardian EventGraph avoids gameplay Tick",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "req": "R28",
+      "check": "Compile WBP_Defeat",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "req": "R28",
+      "check": "WBP_Defeat EventGraph has inline explanation",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "req": "R28",
+      "check": "WBP_Defeat EventGraph avoids gameplay Tick",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "req": "R28",
+      "check": "Compile WBP_Pause",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "req": "R28",
+      "check": "WBP_Pause EventGraph has inline explanation",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "req": "R28",
+      "check": "WBP_Pause EventGraph avoids gameplay Tick",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "req": "R28",
+      "check": "Compile WBP_Victory",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "req": "R28",
+      "check": "WBP_Victory EventGraph has inline explanation",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "req": "R28",
+      "check": "WBP_Victory EventGraph avoids gameplay Tick",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "req": "R28",
+      "check": "Compile BP_MainMenuGameMode",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "req": "R28",
+      "check": "BP_MainMenuGameMode UserConstructionScript avoids gameplay Tick",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "req": "R28",
+      "check": "BP_MainMenuGameMode EventGraph has inline explanation",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "req": "R28",
+      "check": "BP_MainMenuGameMode EventGraph avoids gameplay Tick",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "req": "R28",
+      "check": "Compile WBP_MainMenu",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "req": "R28",
+      "check": "WBP_MainMenu ShowControls has inline explanation",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "req": "R28",
+      "check": "WBP_MainMenu ShowControls avoids gameplay Tick",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "req": "R28",
+      "check": "WBP_MainMenu ShowCredits has inline explanation",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "req": "R28",
+      "check": "WBP_MainMenu ShowCredits avoids gameplay Tick",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "req": "R28",
+      "check": "WBP_MainMenu EventGraph has inline explanation",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "req": "R28",
+      "check": "WBP_MainMenu EventGraph avoids gameplay Tick",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "req": "R18",
+      "check": "Safe jump and double-jump teaching geometry precede branching routes",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "req": "R19",
+      "check": "Tree workshop has copper pipe silhouettes rivets and decorative steam",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "req": "R29",
+      "check": "No asset packs or StarterContent in project",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "req": "R29",
+      "check": "Final geometry uses engine primitives and original authored assets",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "req": "R20",
+      "check": "Final HUD class compiled",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "req": "R23",
+      "check": "HUD mission strings reference both objectives",
+      "passed": true,
+      "detail": "Reviewed DrawHUD: Cells>=6 selects defeat-Guardian objective; otherwise collect-six objective. Visual QA accompanies this structural check."
+    }
+  ],
+  "blueprints": [
+    "/Game/Alpha/BP_BoilerCell.BP_BoilerCell",
+    "/Game/Alpha/BP_BossGate.BP_BossGate",
+    "/Game/Alpha/BP_ClockworkGameMode.BP_ClockworkGameMode",
+    "/Game/Alpha/BP_ClockworkPlayer.BP_ClockworkPlayer",
+    "/Game/Alpha/BP_MaintenanceBot.BP_MaintenanceBot",
+    "/Game/Alpha/WBP_GameHUD.WBP_GameHUD",
+    "/Game/Final/BP_BoilerGuardian.BP_BoilerGuardian",
+    "/Game/Final/WBP_Defeat.WBP_Defeat",
+    "/Game/Final/WBP_Pause.WBP_Pause",
+    "/Game/Final/WBP_Victory.WBP_Victory",
+    "/Game/ModuleSixMenu/BP_MainMenuGameMode.BP_MainMenuGameMode",
+    "/Game/ModuleSixMenu/WBP_MainMenu.WBP_MainMenu"
+  ]
+}

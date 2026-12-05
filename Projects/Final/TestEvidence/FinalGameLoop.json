@@ -1,0 +1,259 @@
+{
+  "checks": [
+    {
+      "req": "R14",
+      "check": "Fresh final game starts active with three HP",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "req": "R11",
+      "check": "Guardian stays dormant before six cells",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "req": "R07",
+      "check": "Enemy patrol changes position without player in range",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "req": "R07",
+      "check": "Enemy reverses at the platform bound",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "req": "R07",
+      "check": "In-range enemy pursues the player",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "req": "R07",
+      "check": "Enemy returns to patrol out of range",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "req": "R26",
+      "check": "Pause shows widget and pauses the world",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "req": "R22",
+      "check": "Elapsed timer and enemies remain frozen during pause",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "req": "R26",
+      "check": "Pause has Resume Restart and Quit buttons",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "req": "R26",
+      "check": "Resume button restores gameplay and hides cursor",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "req": "R26",
+      "check": "Second pause toggle resumes without duplicate widgets",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "req": "R24",
+      "check": "Successful collection stamps pickup feedback time",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "req": "R11",
+      "check": "Six cells plus arena entry triggers warning",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "req": "R24",
+      "check": "Warning lamp shows red during warning",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "req": "R12",
+      "check": "Valve ignores hits outside recovery",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "req": "R11",
+      "check": "Warning transitions into charge",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "req": "R11",
+      "check": "Charge physically moves Guardian inside arena",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "req": "R11",
+      "check": "Charge transitions into recovery",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "req": "R24",
+      "check": "Recovery exposes teal valve",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "req": "R12",
+      "check": "Rising valve contact cannot damage Guardian",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "req": "R12",
+      "check": "Recovery stomp 1 removes exactly one HP",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "req": "R12",
+      "check": "Valve stomp bounces and preserves health 1",
+      "passed": true,
+      "detail": "bounce=494.2489591613412 HP=3"
+    },
+    {
+      "req": "R12",
+      "check": "Repeated contact cannot double-award stomp 1",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "req": "R12",
+      "check": "Recovery stomp 2 removes exactly one HP",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "req": "R12",
+      "check": "Valve stomp bounces and preserves health 2",
+      "passed": true,
+      "detail": "bounce=481.9990201294422 HP=3"
+    },
+    {
+      "req": "R12",
+      "check": "Repeated contact cannot double-award stomp 2",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "req": "R12",
+      "check": "Recovery stomp 3 removes exactly one HP",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "req": "R12",
+      "check": "Valve stomp bounces and preserves health 3",
+      "passed": true,
+      "detail": "bounce=0 HP=3"
+    },
+    {
+      "req": "R12",
+      "check": "Repeated contact cannot double-award stomp 3",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "req": "R13",
+      "check": "Third stomp produces victory and stops gameplay",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "req": "R13",
+      "check": "Victory lights restored boiler power",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "req": "R22",
+      "check": "Victory freezes elapsed time",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "req": "R27",
+      "check": "Victory shows final time and collected total",
+      "passed": true,
+      "detail": "The Guardian is defeated. The canopy is running again.\nTime: 00:11.35    Boiler cells: 6 / 6"
+    },
+    {
+      "req": "R15",
+      "check": "Victory Restart resets health cells timer boss and gate",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "req": "R15",
+      "check": "Restart respawns all six cells and three patrol bots",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "req": "R14",
+      "check": "Zero HP produces defeat widget",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "req": "R22",
+      "check": "Defeat freezes elapsed time",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "req": "R27",
+      "check": "Defeat shows final time and cells",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "req": "R15",
+      "check": "Defeat Restart restores active movement and health",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "req": "R26",
+      "check": "Pause Restart unpauses and resets entire run",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "req": "R14",
+      "check": "Falling below boundary produces defeat",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "req": "R27",
+      "check": "Result Quit ends the play session",
+      "passed": true,
+      "detail": ""
+    }
+  ],
+  "done": true,
+  "started": 232667.418720333,
+  "success": true
+}

@@ -1,0 +1,271 @@
+{
+  "checks": [
+    {
+      "req": "R17",
+      "check": "upper-first teaching waypoint 1",
+      "passed": true,
+      "detail": "X=1131 floor=2"
+    },
+    {
+      "req": "R17",
+      "check": "upper-first teaching waypoint 2",
+      "passed": true,
+      "detail": "X=1882 floor=222"
+    },
+    {
+      "req": "R17",
+      "check": "upper-first teaching waypoint 3",
+      "passed": true,
+      "detail": "X=2381 floor=2"
+    },
+    {
+      "req": "R17",
+      "check": "upper-first first route waypoint 1",
+      "passed": true,
+      "detail": "X=2932 floor=222"
+    },
+    {
+      "req": "R17",
+      "check": "upper-first first route waypoint 2",
+      "passed": true,
+      "detail": "X=3832 floor=402"
+    },
+    {
+      "req": "R17",
+      "check": "upper-first first route waypoint 3",
+      "passed": true,
+      "detail": "X=4931 floor=402"
+    },
+    {
+      "req": "R17",
+      "check": "upper-first first route waypoint 4",
+      "passed": true,
+      "detail": "X=6046 floor=259"
+    },
+    {
+      "req": "R17",
+      "check": "upper-first first route waypoint 5",
+      "passed": true,
+      "detail": "X=6903 floor=43"
+    },
+    {
+      "req": "R17",
+      "check": "upper-first first route collects exactly three cells",
+      "passed": true,
+      "detail": "3"
+    },
+    {
+      "req": "R17",
+      "check": "upper-first other route backwards waypoint 1",
+      "passed": true,
+      "detail": "X=6168 floor=-158"
+    },
+    {
+      "req": "R17",
+      "check": "upper-first other route backwards waypoint 2",
+      "passed": true,
+      "detail": "X=5069 floor=2"
+    },
+    {
+      "req": "R17",
+      "check": "upper-first other route backwards waypoint 3",
+      "passed": true,
+      "detail": "X=3967 floor=2"
+    },
+    {
+      "req": "R17",
+      "check": "upper-first other route backwards waypoint 4",
+      "passed": true,
+      "detail": "X=3067 floor=-158"
+    },
+    {
+      "req": "R17",
+      "check": "upper-first other route backwards waypoint 5",
+      "passed": true,
+      "detail": "X=2384 floor=43"
+    },
+    {
+      "req": "R17",
+      "check": "upper-first backtracking finds all six cells",
+      "passed": true,
+      "detail": "6"
+    },
+    {
+      "req": "R17",
+      "check": "upper-first return to gate waypoint 1",
+      "passed": true,
+      "detail": "X=2932 floor=-158"
+    },
+    {
+      "req": "R17",
+      "check": "upper-first return to gate waypoint 2",
+      "passed": true,
+      "detail": "X=3832 floor=2"
+    },
+    {
+      "req": "R17",
+      "check": "upper-first return to gate waypoint 3",
+      "passed": true,
+      "detail": "X=4930 floor=2"
+    },
+    {
+      "req": "R17",
+      "check": "upper-first return to gate waypoint 4",
+      "passed": true,
+      "detail": "X=6033 floor=-158"
+    },
+    {
+      "req": "R17",
+      "check": "upper-first return to gate waypoint 5",
+      "passed": true,
+      "detail": "X=6833 floor=2"
+    },
+    {
+      "req": "R17",
+      "check": "upper-first through open gate waypoint 1",
+      "passed": true,
+      "detail": "X=7683 floor=2"
+    },
+    {
+      "req": "R17",
+      "check": "upper-first reaches arena approach without falling",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "req": "R17",
+      "check": "lower-first teaching waypoint 1",
+      "passed": true,
+      "detail": "X=1131 floor=2"
+    },
+    {
+      "req": "R17",
+      "check": "lower-first teaching waypoint 2",
+      "passed": true,
+      "detail": "X=1880 floor=222"
+    },
+    {
+      "req": "R17",
+      "check": "lower-first teaching waypoint 3",
+      "passed": true,
+      "detail": "X=2380 floor=2"
+    },
+    {
+      "req": "R17",
+      "check": "lower-first first route waypoint 1",
+      "passed": true,
+      "detail": "X=2931 floor=-158"
+    },
+    {
+      "req": "R17",
+      "check": "lower-first first route waypoint 2",
+      "passed": true,
+      "detail": "X=3832 floor=2"
+    },
+    {
+      "req": "R17",
+      "check": "lower-first first route waypoint 3",
+      "passed": true,
+      "detail": "X=4930 floor=2"
+    },
+    {
+      "req": "R17",
+      "check": "lower-first first route waypoint 4",
+      "passed": true,
+      "detail": "X=6033 floor=-158"
+    },
+    {
+      "req": "R17",
+      "check": "lower-first first route waypoint 5",
+      "passed": true,
+      "detail": "X=6833 floor=2"
+    },
+    {
+      "req": "R17",
+      "check": "lower-first first route collects exactly three cells",
+      "passed": true,
+      "detail": "3"
+    },
+    {
+      "req": "R17",
+      "check": "lower-first other route backwards waypoint 1",
+      "passed": true,
+      "detail": "X=6168 floor=222"
+    },
+    {
+      "req": "R17",
+      "check": "lower-first other route backwards waypoint 2",
+      "passed": true,
+      "detail": "X=5067 floor=402"
+    },
+    {
+      "req": "R17",
+      "check": "lower-first other route backwards waypoint 3",
+      "passed": true,
+      "detail": "X=3968 floor=408"
+    },
+    {
+      "req": "R17",
+      "check": "lower-first other route backwards waypoint 4",
+      "passed": true,
+      "detail": "X=2931 floor=222"
+    },
+    {
+      "req": "R17",
+      "check": "lower-first other route backwards waypoint 5",
+      "passed": true,
+      "detail": "X=2495 floor=36"
+    },
+    {
+      "req": "R17",
+      "check": "lower-first backtracking finds all six cells",
+      "passed": true,
+      "detail": "6"
+    },
+    {
+      "req": "R17",
+      "check": "lower-first return to gate waypoint 1",
+      "passed": true,
+      "detail": "X=2932 floor=-158"
+    },
+    {
+      "req": "R17",
+      "check": "lower-first return to gate waypoint 2",
+      "passed": true,
+      "detail": "X=3831 floor=2"
+    },
+    {
+      "req": "R17",
+      "check": "lower-first return to gate waypoint 3",
+      "passed": true,
+      "detail": "X=4936 floor=2"
+    },
+    {
+      "req": "R17",
+      "check": "lower-first return to gate waypoint 4",
+      "passed": true,
+      "detail": "X=6031 floor=-158"
+    },
+    {
+      "req": "R17",
+      "check": "lower-first return to gate waypoint 5",
+      "passed": true,
+      "detail": "X=6833 floor=2"
+    },
+    {
+      "req": "R17",
+      "check": "lower-first through open gate waypoint 1",
+      "passed": true,
+      "detail": "X=7683 floor=2"
+    },
+    {
+      "req": "R17",
+      "check": "lower-first reaches arena approach without falling",
+      "passed": true,
+      "detail": ""
+    }
+  ],
+  "done": true,
+  "started": 232671.504559083,
+  "success": true
+}
