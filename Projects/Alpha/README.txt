@@ -13,7 +13,7 @@ Collect six gold boiler cells by overlapping them. There are three on the upper 
 
 ALPHA SCOPE
 The original matrix schedules these requirements for Alpha: R01 planar movement, R02 side camera, R03 ground jump, R04 double jump, R05 health and immunity, R06 enemy stomp, R08 six unique cells, R09 authoritative totals, R10 six-cell arena gate, and R16 complete level blockout.
-The Guardian model in the arena is a noncombat placeholder. Its warning/charge/recovery fight, three-hit health, victory flow, patrol/pursuit enemy behavior, full menus, gear-shaped health display, and finished effects retain their later-phase dates. The HUD confirms the gate is open after six cells. The Guardian fight is not playable in this milestone.
+The Guardian model in the arena is a noncombat placeholder. Its warning/charge/recovery fight, three-hit health, victory flow, patrol/pursuit behaviors, full menus, gear-shaped health display, and finished effects retain their later-phase dates. The HUD confirms the gate is open after six cells. The Guardian fight is not playable in this milestone.
 
 LEVEL FLOW
 A wide safe start introduces an 80 cm jump obstacle. A stationary bot comes next, on a broad visible landing. The tree junction introduces a 220 cm ledge that needs the second jump. Two vertically separated routes each hold three cells; 200 cm gaps are inside the measured jump range. Amber lips and lamps identify landing surfaces. Background tree and pipe silhouettes are decorative and cannot block the gameplay plane. The gate approach leads to a wide arena floor with two raised side platforms.

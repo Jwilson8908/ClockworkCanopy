@@ -6,7 +6,7 @@ Jordan Wilson | GAM 303 | Unreal Engine 5.8 | Public course repository
 
 **The final platformer submission is [Projects/Final](Projects/Final).** Open `Projects/Final/ClockworkCanopy.uproject`, press Play, then choose PLAY on the animated menu. It contains the two collectible routes, patrolling/pursuing enemies, three-hit Boiler Guardian, health/time/cell HUD, pause, victory/defeat and restart.
 
-The completed final traceability matrix and updated test plan are in [Projects/Final/Submissions](Projects/Final/Submissions). [Final verification evidence](Projects/Final/TestEvidence/FinalVerification.json) records 174 gameplay, route and rendered-menu checks plus 94 structural checks, including their methods and limitations. All passed. The original development dates and feature branches are preserved. Repository restoration is tracked in tasks #1/#2 and pull request #3. Earlier alpha and tutorial projects below are preserved as prior coursework.
+The completed final traceability matrix and updated test plan are in [Projects/Final/Submissions](Projects/Final/Submissions). [Final verification evidence](Projects/Final/TestEvidence/FinalVerification.json) records 174 gameplay, route and rendered-menu checks plus 94 structural checks, including their methods and limitations. All passed. The original development dates and feature branches are preserved. Development evidence is available in the commit history and feature branches. Original issue and pull-request pages were removed during repository recreation. Earlier alpha and tutorial projects below are preserved as prior coursework.
 
 ## Current projects
 
