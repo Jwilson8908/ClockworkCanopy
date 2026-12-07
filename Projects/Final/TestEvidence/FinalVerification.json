@@ -43,9 +43,11 @@
   ],
   "repository": "https://github.com/Jwilson8908/ClockworkCanopy",
   "feature_branch": "feature/final-guardian-loop",
-  "pull_request": "https://github.com/Jwilson8908/ClockworkCanopy/pull/5",
-  "tasks": [
-    3,
-    4
-  ]
+  "repository_restored": "2026-12-06",
+  "restoration_review": "https://github.com/Jwilson8908/ClockworkCanopy/pull/3",
+  "restoration_tasks": [
+    1,
+    2
+  ],
+  "history_note": "Original development commits and feature branches were preserved. Original pull-request and issue pages were removed when the repository was recreated. Gameplay results remain those recorded on December 5."
 }

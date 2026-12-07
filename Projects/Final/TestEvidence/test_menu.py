@@ -32,15 +32,15 @@ def tick(dt):
    ck('Main menu displays all four required buttons',all(child(n,u.Button).get_is_enabled() for n in ['PlayButton','ControlsButton','CreditsButton','QuitButton']))
    ck('Main menu uses visible cursor and UI input',u.GameplayStatics.get_player_controller(w,0).get_editor_property('show_mouse_cursor'))
    ck('Menu entrance animation fades from transparent to opaque',st.get('min_opacity',1)<.5 and child('MenuPanel').get_render_opacity()>.95)
-   u.SystemLibrary.execute_console_command(w,'Shot showui filename=/tmp/ClockworkCanopy/menu.png');click('ControlsButton');st['info_start']=child('InfoPanel').get_render_opacity()
+   u.SystemLibrary.execute_console_command(w,'Shot showui filename='+str(R/'menu.png'));click('ControlsButton');st['info_start']=child('InfoPanel').get_render_opacity()
   elif s==1:
    st['info_end']=child('InfoPanel').get_render_opacity();st['info_anim']=str(menu.get_editor_property('InfoFadeIn'));st['main_anim']=str(menu.get_editor_property('MenuFadeIn'));st['info_time']=menu.get_animation_current_time(menu.get_editor_property('InfoFadeIn'));st['info_playing']=menu.is_animation_playing(menu.get_editor_property('InfoFadeIn'));text=str(child('InfoBody',u.TextBlock).get_text());ck('Controls includes movement jump interaction and game rules',all(x in text for x in ['A/D','Space','6 boiler','Guardian','3 health']))
    ck('Controls uses the separate information animation',st.get('min_info_1',1)<.5 and child('InfoPanel').get_render_opacity()>.95 and menu.get_editor_property('InfoFadeIn')!=menu.get_editor_property('MenuFadeIn'))
-   u.SystemLibrary.execute_console_command(w,'Shot showui filename=/tmp/ClockworkCanopy/controls.png');click('CreditsButton')
+   u.SystemLibrary.execute_console_command(w,'Shot showui filename='+str(R/'controls.png'));click('CreditsButton')
   elif s==2:
    text=str(child('InfoBody',u.TextBlock).get_text());ck('Credits lists Jordan Wilson GAM 303 and Joseph Whitworth',all(x in text for x in ['Jordan Wilson','GAM 303','Joseph Whitworth']))
    ck('Information fade replays and completes after Credits click',st.get('min_info_2',1)<.5 and child('InfoPanel').get_render_opacity()>.95)
-   u.SystemLibrary.execute_console_command(w,'Shot showui filename=/tmp/ClockworkCanopy/credits.png');click('PlayButton')
+   u.SystemLibrary.execute_console_command(w,'Shot showui filename='+str(R/'credits.png'));click('PlayButton')
   elif s==3:
    if not w:return
    gm=u.GameplayStatics.get_game_mode(w);ck('Play opens the actual playable boiler-cell level',gm.get_class().get_name()=='BP_ClockworkGameMode_C')
