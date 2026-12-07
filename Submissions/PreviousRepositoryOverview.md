@@ -28,4 +28,3 @@ Door animation uses a 0.02-second timer rather than a Timeline. Turret tracking 
 ## Submission
 
 Submit the MP4 screencast and the separate Module Three Skills Implementation Plan DOCX. The project is provided so you can inspect, run, and record the Blueprints. A recording of gameplay alone is insufficient: show the final Blueprint graphs at readable zoom.
-
