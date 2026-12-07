@@ -30,5 +30,3 @@ The final traceability matrix/test plan is in `Submissions`. Executed test repor
 Private course repository: https://github.com/Jwilson8908/ClockworkCanopy
 
 Final project folder: `Projects/Final`. Earlier Alpha and tutorial submissions remain separate. The instructor must have access to the private repository to grade it.
-
-

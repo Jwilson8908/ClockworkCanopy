@@ -33,4 +33,3 @@ The layout is static geometry; no level Blueprint is needed to position the envi
 
 Dan Taylor, Ten Principles of Good Level Design Part 1, Game Developer, September 29, 2013.
 https://www.gamedeveloper.com/design/ten-principles-of-good-level-design-part-1-
-

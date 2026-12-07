@@ -33,4 +33,3 @@ See TestEvidence/AlphaTestResults.json and the submitted workbook's Test Plan sh
 
 REPOSITORY
 Existing course repository: https://github.com/Jwilson8908/ClockworkCanopy (private). This alpha source is tracked in Projects/Alpha in the course repository. The included .gitignore excludes generated folders, and .gitattributes defines Git LFS tracking for .uasset/.umap when the project is added to a local repository.
-
