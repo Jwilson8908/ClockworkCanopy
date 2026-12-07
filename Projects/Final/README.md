@@ -27,6 +27,6 @@ The optional `CanopyWidgetTools` plugin is an editor authoring helper and is dis
 
 The final traceability matrix/test plan is in `Submissions`. Executed test reports, methods, known limitations and regression scripts are in `TestEvidence`. Tests use temporary runtime fixtures; test resets do not save progress into the level. The matrix preserves the original phase schedule and distinguishes optional historical tutorial work from final-platformer requirements.
 
-Private course repository: https://github.com/Jwilson8908/ClockworkCanopy
+Course repository: https://github.com/Jwilson8908/ClockworkCanopy
 
-Final project folder: `Projects/Final`. Earlier Alpha and tutorial submissions remain separate. The instructor must have access to the private repository to grade it.
+Final project folder: `Projects/Final`. Earlier Alpha and tutorial submissions remain separate. The repository is public so the instructor can access the submitted source.
